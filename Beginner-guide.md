@@ -9,3 +9,6 @@ You have 10 hearts. Every time you get touched by an enemy, you lose one. If you
 
 ## Enemies
 Most enemies will pathfind to you so be careful
+
+## Camera
+Pressing F will change the players that your camera is focused on as they may separate
